@@ -12,7 +12,7 @@ exports.getAllTasks = async (req, res) => {
 
 // Obtenir une tâche par ID
 exports.getTaskById = async (req, res) => {
-  try {
+  try { jjjj
     const task = await taskService.getTaskById(req.params.id);
     if (!task) {
       return res.status(404).json({ message: 'Tâche non trouvée' });
